@@ -1,0 +1,414 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		24D72F0F47BB21F4F06F9B9C /* AuraEmitterLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 630939A45291E54977776914 /* AuraEmitterLayer.swift */; };
+		2B22C564D2222E5D60634677 /* ParticleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749219E47E0F78DDA1D1161A /* ParticleViewModel.swift */; };
+		3F0F1EA30D6E4E7D44A88200 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7D82B15AE7FC5F98213366D /* GalleryView.swift */; };
+		42E945D3345AE3FE7D2B5AD6 /* ReplicatorLayerBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E30FBEB596F69CCC0B234BB9 /* ReplicatorLayerBuilder.swift */; };
+		4F4A3FAA7DDB01E83CA96083 /* AnimationPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF86FE9DE5CA86ED2691DAF /* AnimationPreset.swift */; };
+		7582BFA3D2E68F5A55CBB994 /* AuraMotionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1E599613721643A6C4D419F /* AuraMotionApp.swift */; };
+		778FB3E7E39A729EB50BD32C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0F8141E336D5DF28E7B5CA8 /* Assets.xcassets */; };
+		801257EC1F107FFAEEFC90CE /* GalleryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F9800ABE801AA17B0F92F5 /* GalleryViewModel.swift */; };
+		8F851EDF511762F6AC53F2D8 /* ReplicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86F22D48576A8AF7EB0E53ED /* ReplicatorView.swift */; };
+		AC3455BADECF936C413424C2 /* ShapePathBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C458C94CB42AACA71EA3190 /* ShapePathBuilder.swift */; };
+		AC8E4BABDD54C51ECD467733 /* ParticleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70728D5DAC6E1D3649D93775 /* ParticleView.swift */; };
+		AF6138B24309260A43021EAE /* ReplicatorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19A4449BD20B1EDC4104871F /* ReplicatorViewModel.swift */; };
+		B276A1E348C5123201BAA42E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3124192B163E9C08784B5BAE /* ContentView.swift */; };
+		D12C931D0DF120FEAC7075BA /* MorphingShapeLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FA80D6CCA7593ADC3A729C /* MorphingShapeLayer.swift */; };
+		E06E6A00E4C8B1D318DE81DC /* MorphViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10C2A676C93247504EBAA846 /* MorphViewModel.swift */; };
+		FC6E2C306813623310BDF208 /* MorphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 246016AFBD017A9E1C65AFA7 /* MorphView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		10C2A676C93247504EBAA846 /* MorphViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorphViewModel.swift; sourceTree = "<group>"; };
+		19A4449BD20B1EDC4104871F /* ReplicatorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplicatorViewModel.swift; sourceTree = "<group>"; };
+		246016AFBD017A9E1C65AFA7 /* MorphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorphView.swift; sourceTree = "<group>"; };
+		29F9800ABE801AA17B0F92F5 /* GalleryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryViewModel.swift; sourceTree = "<group>"; };
+		3124192B163E9C08784B5BAE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		630939A45291E54977776914 /* AuraEmitterLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraEmitterLayer.swift; sourceTree = "<group>"; };
+		6C458C94CB42AACA71EA3190 /* ShapePathBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShapePathBuilder.swift; sourceTree = "<group>"; };
+		6DF86FE9DE5CA86ED2691DAF /* AnimationPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationPreset.swift; sourceTree = "<group>"; };
+		70728D5DAC6E1D3649D93775 /* ParticleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticleView.swift; sourceTree = "<group>"; };
+		749219E47E0F78DDA1D1161A /* ParticleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticleViewModel.swift; sourceTree = "<group>"; };
+		858C6467F849D16BAAAB346B /* AuraMotion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AuraMotion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		86F22D48576A8AF7EB0E53ED /* ReplicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplicatorView.swift; sourceTree = "<group>"; };
+		951B1B45CAF7A605D373F4A3 /* AuraMotion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AuraMotion.entitlements; sourceTree = "<group>"; };
+		C1E599613721643A6C4D419F /* AuraMotionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraMotionApp.swift; sourceTree = "<group>"; };
+		C7D82B15AE7FC5F98213366D /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		DEAA264D134528CD3D3451E3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E0F8141E336D5DF28E7B5CA8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E30FBEB596F69CCC0B234BB9 /* ReplicatorLayerBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplicatorLayerBuilder.swift; sourceTree = "<group>"; };
+		E6FA80D6CCA7593ADC3A729C /* MorphingShapeLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorphingShapeLayer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		055FFE2CACFEEAB20F9A980B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6DF86FE9DE5CA86ED2691DAF /* AnimationPreset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2C2F1DA54932B8F6A66CF481 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				858C6467F849D16BAAAB346B /* AuraMotion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6038D2D86C45C52861D02949 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C1E599613721643A6C4D419F /* AuraMotionApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		60534601D0EB27EC3A3AE898 /* CALayers */ = {
+			isa = PBXGroup;
+			children = (
+				630939A45291E54977776914 /* AuraEmitterLayer.swift */,
+				E6FA80D6CCA7593ADC3A729C /* MorphingShapeLayer.swift */,
+				E30FBEB596F69CCC0B234BB9 /* ReplicatorLayerBuilder.swift */,
+				6C458C94CB42AACA71EA3190 /* ShapePathBuilder.swift */,
+			);
+			path = CALayers;
+			sourceTree = "<group>";
+		};
+		6A293DEE0EB703A5E2B08775 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3124192B163E9C08784B5BAE /* ContentView.swift */,
+				C7D82B15AE7FC5F98213366D /* GalleryView.swift */,
+				246016AFBD017A9E1C65AFA7 /* MorphView.swift */,
+				70728D5DAC6E1D3649D93775 /* ParticleView.swift */,
+				86F22D48576A8AF7EB0E53ED /* ReplicatorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A6BA9BC24081DC45922F2049 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E0F8141E336D5DF28E7B5CA8 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A8BFE919F784DC6865527154 = {
+			isa = PBXGroup;
+			children = (
+				DA3DF657515263CFBBA33F47 /* AuraMotion */,
+				2C2F1DA54932B8F6A66CF481 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BCED1BB8A0E13A7005FFE8C7 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				29F9800ABE801AA17B0F92F5 /* GalleryViewModel.swift */,
+				10C2A676C93247504EBAA846 /* MorphViewModel.swift */,
+				749219E47E0F78DDA1D1161A /* ParticleViewModel.swift */,
+				19A4449BD20B1EDC4104871F /* ReplicatorViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DA3DF657515263CFBBA33F47 /* AuraMotion */ = {
+			isa = PBXGroup;
+			children = (
+				951B1B45CAF7A605D373F4A3 /* AuraMotion.entitlements */,
+				DEAA264D134528CD3D3451E3 /* Info.plist */,
+				6038D2D86C45C52861D02949 /* App */,
+				60534601D0EB27EC3A3AE898 /* CALayers */,
+				055FFE2CACFEEAB20F9A980B /* Models */,
+				A6BA9BC24081DC45922F2049 /* Resources */,
+				BCED1BB8A0E13A7005FFE8C7 /* ViewModels */,
+				6A293DEE0EB703A5E2B08775 /* Views */,
+			);
+			path = AuraMotion;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		09D6404C1B7AA3F59E2DD4D3 /* AuraMotion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0AA9232FA03D1454AC8D336A /* Build configuration list for PBXNativeTarget "AuraMotion" */;
+			buildPhases = (
+				7A3E14F468AF094E549D4D70 /* Sources */,
+				4E61F8639795784C5241370F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AuraMotion;
+			packageProductDependencies = (
+			);
+			productName = AuraMotion;
+			productReference = 858C6467F849D16BAAAB346B /* AuraMotion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8ADF1AEF72F670EBB0E0EFA1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					09D6404C1B7AA3F59E2DD4D3 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 4295CCA576C61CBC18306403 /* Build configuration list for PBXProject "AuraMotion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A8BFE919F784DC6865527154;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				09D6404C1B7AA3F59E2DD4D3 /* AuraMotion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4E61F8639795784C5241370F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				778FB3E7E39A729EB50BD32C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A3E14F468AF094E549D4D70 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F4A3FAA7DDB01E83CA96083 /* AnimationPreset.swift in Sources */,
+				24D72F0F47BB21F4F06F9B9C /* AuraEmitterLayer.swift in Sources */,
+				7582BFA3D2E68F5A55CBB994 /* AuraMotionApp.swift in Sources */,
+				B276A1E348C5123201BAA42E /* ContentView.swift in Sources */,
+				3F0F1EA30D6E4E7D44A88200 /* GalleryView.swift in Sources */,
+				801257EC1F107FFAEEFC90CE /* GalleryViewModel.swift in Sources */,
+				FC6E2C306813623310BDF208 /* MorphView.swift in Sources */,
+				E06E6A00E4C8B1D318DE81DC /* MorphViewModel.swift in Sources */,
+				D12C931D0DF120FEAC7075BA /* MorphingShapeLayer.swift in Sources */,
+				AC8E4BABDD54C51ECD467733 /* ParticleView.swift in Sources */,
+				2B22C564D2222E5D60634677 /* ParticleViewModel.swift in Sources */,
+				42E945D3345AE3FE7D2B5AD6 /* ReplicatorLayerBuilder.swift in Sources */,
+				8F851EDF511762F6AC53F2D8 /* ReplicatorView.swift in Sources */,
+				AF6138B24309260A43021EAE /* ReplicatorViewModel.swift in Sources */,
+				AC3455BADECF936C413424C2 /* ShapePathBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2AEA34527CEF5BF55232A238 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		40A99F0E23088BA89DF4EFF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B88A163FBD9958E62042D9FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AuraMotion/AuraMotion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AuraMotion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.auramotion;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FC6864C2D5F76DB617EA480F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AuraMotion/AuraMotion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AuraMotion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.auramotion;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0AA9232FA03D1454AC8D336A /* Build configuration list for PBXNativeTarget "AuraMotion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC6864C2D5F76DB617EA480F /* Debug */,
+				B88A163FBD9958E62042D9FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4295CCA576C61CBC18306403 /* Build configuration list for PBXProject "AuraMotion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40A99F0E23088BA89DF4EFF4 /* Debug */,
+				2AEA34527CEF5BF55232A238 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8ADF1AEF72F670EBB0E0EFA1 /* Project object */;
+}
